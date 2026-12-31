@@ -1,0 +1,14 @@
+[
+  { "id": "commIcon", "category": "illustrations", "capaFodona": "commIcon.png", "galleryFolder": "commIcon" },
+  { "id": "commHalf", "category": "illustrations", "capaFodona": "commHalf.png", "galleryFolder": "commHalf" },
+  { "id": "commFull", "category": "illustrations", "capaFodona": "commFull.png", "galleryFolder": "commFull" },
+  { "id": "commChibi", "category": "illustrations", "capaFodona": "commChibi.png", "galleryFolder": "commChibi" },
+  { "id": "commVeadoMini", "category": "vtuber", "capaFodona": "commVeadoMini.png", "galleryFolder": "commVeadoMini" },
+  { "id": "commVeadoFull", "category": "vtuber", "capaFodona": "commVeadoFull.png", "galleryFolder": "commVeadoFull" },
+  { "id": "commLive2d", "category": "vtuber", "capaFodona": "commLive2d.png", "galleryFolder": "commLive2d" },
+  { "id": "commEmotes", "category": "extra", "capaFodona": "commEmotes.png", "galleryFolder": "commEmotes" },
+  { "id": "commThumbs", "category": "extra", "capaFodona": "commThumbs.png", "galleryFolder": "commThumbs" },
+  { "id": "commBannerOlho", "category": "extra", "capaFodona": "commBannerOlho.png", "galleryFolder": "commBannerOlho" },
+  { "id": "commPizza", "category": "ych", "capaFodona": "commPizza.png", "galleryFolder": "commPizza" },
+  { "id": "commPrideFlag", "category": "ych", "capaFodona": "commPrideFlag.png", "galleryFolder": "commPrideFlag" }
+]

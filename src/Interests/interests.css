@@ -1,0 +1,53 @@
+@import "tailwindcss";
+
+.YEAH{
+
+    @apply border-solid border-b-5 border-(--detail);
+    background-image: url('../assets/1.png');
+    background-size: cover;
+    background-position: center;
+
+}
+
+.introverted{
+
+    
+    background-image: url('../assets/clouds.webp');
+    background-size: cover;
+    background-position: center;
+
+}
+
+.umStarDivider{
+
+    @apply p-4 bg-no-repeat;
+
+    background-image: url('../assets/dividerUmEstrela.png');
+    background-size: cover;
+    background-position: center;
+
+}
+
+
+.disco {
+    @apply motion-safe:animate-spin size-90 md:size-120 -z-5 absolute md:sticky left-0 top-10 sm:top-12 md:top-60;
+    animation-duration: 5s;
+
+}
+
+.int p {
+    @apply font-mono text-amber-50 text-justify text-base;
+}
+
+.int h3 {
+    @apply font-serif text-(--detail) font-bold text-lg;
+}
+
+.vermelho::first-letter {
+    @apply text-(--detail)
+}
+
+.playCapa {
+    @apply size-auto md:w-400 hover:scale-110 transition-all ease-out hover:border-2 rounded-2xl border-amber-50;
+
+}

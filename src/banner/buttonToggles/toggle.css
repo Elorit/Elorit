@@ -1,0 +1,52 @@
+/* BOTÃO MUDAR LINGUA */
+
+.toggle-wrapper {
+  display: inline-flex;
+  align-items: center;
+  position: relative;
+}
+
+.check[type="checkbox"] {
+  position: absolute;
+  opacity: 0;
+  width: 0;
+  height: 0;
+  pointer-events: none;
+}
+
+.lang {
+  display: inline-block; /* Essencial para respeitar width e height */
+  flex-shrink: 0;
+  cursor: pointer;
+  width: 100px;
+  height: 50px;
+  background: rgb(255, 255, 255);
+  border-radius: 100px;
+  position: relative;
+}
+
+.lang::after {
+  content: "";
+  position: absolute;
+  top: 5px;
+  left: 5px;
+  width: 40px;
+  height: 40px;
+  background: url(uk.png) center no-repeat;
+  background-size: cover;
+  border-radius: 90px;
+  transition: 0.3s;
+}
+
+.check:checked + .lang::after {
+  left: calc(100% - 5px);
+  transform: translateX(-100%);
+  background: url(brazil.png) center no-repeat;
+  background-size: cover;
+}
+
+.lang:active::after {
+  width: 60px;
+}
+
+/* FIM BOTÃO MUDAR LINGUA */

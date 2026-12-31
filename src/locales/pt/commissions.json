@@ -1,0 +1,119 @@
+{
+  "title": " Lembrando: Se você quer algo específico que não está nessa lista, fale diretamente comigo no Discord (elorit)",
+  "contact": "Tem alguma dúvida? Entre em contato comigo diretamente no Discord: elorit",
+  "noAddons": "Sem add-ons",
+  "examplesTitle": "Exemplos:",
+  "categories": {
+    "illustrations": "Ilustrações",
+    "vtuber": "Para os Vtubers",
+    "extra" : "Social e Conteúdo",
+    "ych": "YCH"
+  },
+  "items": {
+    "commIcon": {
+      "name": "Icon",
+      "includes": "1 imagem de ícone do seu OC (fundo simples e/ou transparente)",
+      "addons": ["+1 Personagem +$30 BRL"],
+      "price": [{ "label": "1 ICON", "value": "$30.00 BRL" }]
+    },
+    "commHalf": {
+      "name": "Half Body",
+      "includes": "1 imagem de meio corpo do seu OC (fundo simples e/ou transparente)",
+      "addons": ["Personagem adicional: +50% do preço original", "Pets: +$20 BRL", "Fundo com estampa NÃO aumenta o preço", "Fundo simples: +$25 BRL", "Fundo complexo: +$50 BRL"],
+      "price": [{ "label": "1 Meio Corpo", "value": "$65.00 BRL" }]
+    },
+    "commFull": {
+      "name": "Fullbody",
+      "includes": "1 imagem de corpo inteiro do seu OC (fundo simples e/ou transparente)",
+      "addons": ["Personagem adicional: +50% do preço original", "Pets: +$20 BRL", "Fundo com estampa NÃO aumenta o preço", "Fundo simples: +$25 BRL", "Fundo complexo: +$50 BRL"],
+      "price": [{ "label": "1 Corpo inteiro", "value": "$90.00 BRL" }]
+    },
+    "commChibi": {
+      "name": "Chibi",
+      "includes": "1 desenho chibi de corpo inteiro do seu OC (fundo simples e/ou transparente)",
+      "addons": ["Pets +$15 BRL", "Fundo simples +$25 BRL"],
+      "price": [
+        { "label": "1 Chibi", "value": "$20.00 BRL" },
+        { "label": "1 Chibi Animado", "value": "$60.00 BRL" }
+      ]
+    },
+    "commVeadoMini": {
+      "name": "PNGTuber Veadotube MINI",
+      "includes": "1 pose, 2 expressões (neutra + uma à sua escolha). Você vai ter o arquivo .veado (para o Veadotube) e todas as imagens separadas",
+      "addons": ["Pose extra +$20 BRL", "Expressão extra +$5 BRL", "Outfit extra +$30 BRL"],
+      "price": [
+        { "label": "PNGTuber Chibi", "value": "$50.00 BRL" },
+        { "label": "PNGTuber Busto", "value": "$70.00 BRL" },
+        { "label": "PNGTuber FullBody", "value": "$120.00 BRL" }
+      ]
+    },
+    "commVeadoFull": {
+      "name": "PNGTuber Veadotube",
+      "includes": "1 pose, 2 expressões (neutra + uma à sua escolha). Você vai ter o arquivo .veado (para o Veadotube)",
+      "addons": ["Pose extra +$30 BRL", "Expressão extra +$10 BRL", "Outfit extra +$50 BRL"],
+      "price": [
+        { "label": "PNGTuber Chibi", "value": "$80.00 BRL" },
+        { "label": "PNGTuber Busto", "value": "$130.00 BRL" }
+      ]
+    },
+    "commLive2d": {
+      "name": "Modelo Live2D (fechado)",
+      "includes": "Modelo Live2D com arquivo .psd com rigging completo, incluindo VBridger",
+      "addons": [
+        "1 emoticon/toggle de expressão +$25 BRL cada",
+        "+1 toggle de mão +$50 BRL cada",
+        "Toggle penteado extra de cabelo começando a partir de $50 BRL",
+        "Toggle Outfit extra a partir de $80 BRL"
+      ],
+      "price": [
+        { "label": "ARTE de Modelo de BUSTO", "value": "$150.00 BRL" },
+        { "label": "ARTE de modelo de Meio Corpo", "value": "$250.00 BRL" },
+        { "label": "ARTE de modelo de Corpo Inteiro", "value": "$350.00 BRL" },
+        { "label": "Modelo de Busto ARTE + RIGGING", "value": "$270.00 BRL" },
+        { "label": "Modelo de Meio Corpo ARTE + RIGGING", "value": "$370.00 BRL" },
+        { "label": "Modelo de Corpo Inteiro ARTE + RIGGING", "value": "$470.00 BRL" }
+      ]
+    },
+    "commEmotes": {
+      "name": "Emote Packs",
+      "includes": "Um pacote de emotes à sua escolha.",
+      "addons": [],
+      "price": [
+        { "label": "5 Emotes estáticos", "value": "$30.00 BRL" },
+        { "label": "10 Emotes estáticos", "value": "$50.00 BRL" },
+        { "label": "5 Emotes animados", "value": "$60.00 BRL" },
+        { "label": "10 Emotes animados", "value": "$80.00 BRL" }
+      ]
+    },
+    "commThumbs": {
+      "name": "Thumbnails para vídeos",
+      "includes": "Uma thumbnail para seu vídeo",
+      "addons": [],
+      "price": [{ "label": "Thumbnail", "value": "$40.00 BRL" }]
+    },
+    "commBannerOlho": {
+      "name": "Banner Olhos",
+      "includes": "Um banner para sua rede social ou canal dos olhos do seu personagem",
+      "addons": [],
+      "price": [{ "label": "Banner", "value": "$50.00 BRL" }]
+    },
+    "commPizza": {
+      "name": "Pizza YCH",
+      "includes": "Seu personagem original na base YCH, conforme mostrado abaixo.",
+      "addons": [],
+      "price": [{ "label": "YCH", "value": "$35.00 BRL" }]
+    },
+    "commPrideFlag": {
+      "name": "Pride Flag YCH",
+      "includes": "Seu personagem original na base YCH, conforme mostrado abaixo.",
+      "addons": [
+        "Escolha entre opção A e opção B",
+        "Expressão facial",
+        "Escolha sua bandeira",
+        "Adição de tinta de rosto",
+        "Mudanças no corpo para personagens com mais traços de animais"
+      ],
+      "price": [{ "label": "YCH", "value": "$15.00 BRL" }]
+    }
+  }
+}

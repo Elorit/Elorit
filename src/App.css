@@ -1,0 +1,51 @@
+@import "tailwindcss";
+
+html {
+    scroll-behavior: smooth;
+}
+
+.bg {
+    position: fixed;
+    inset: 0;
+    
+    background: linear-gradient(134deg, rgb(14, 12, 13) 0%, rgb(114, 107, 117) 100%);
+    z-index: -50;
+
+    @apply overflow-x-hidden ;
+}
+
+.pat {
+    --pat-width: 300px;
+    --pat-height: 300px;
+    --pat-speed: 10s;
+
+    position: fixed;
+    top: calc(-1 * var(--pat-height));
+    left: calc(-1 * var(--pat-width));
+    height: calc(100% + (var(--pat-height) * 2));
+    width: calc(100% + (var(--pat-width) * 2));
+
+    background-image: url("./assets/checker.png");
+    background-repeat: repeat;
+    background-size: var(--pat-width) var(--pat-height);
+    opacity: 0.5;
+    animation: scroll var(--pat-speed) linear infinite;
+    z-index: -50;
+    pointer-events: none;
+    
+    overflow-x: hidden;
+}
+
+.card-layer {
+    position: relative;
+    z-index: 1;
+}
+
+@keyframes scroll {
+    0% {
+        transform: translate3d(0, 0, 0);
+    }
+    100% {
+        transform: translate3d(var(--pat-width), 0, 0);
+    }
+}

@@ -1,0 +1,4 @@
+.custom-scroll {
+  scrollbar-width: thin; /* auto | thin | none */
+  scrollbar-color: rgba(0, 0, 0, 0.5) transparent;
+}
