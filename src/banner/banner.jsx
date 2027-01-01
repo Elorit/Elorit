@@ -3,7 +3,7 @@
 import './banner.css';
 
 import Navigation from './navigation';
-import Vgen from '../assets/VgenIco.png'
+import Vgen from '../assets/vgenIco.png'
 
 import { useTranslation } from 'react-i18next';
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
