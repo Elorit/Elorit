@@ -7,7 +7,7 @@ import { useTranslation } from 'react-i18next';
 import './App.css';
 
 
-import { BrowserRouter, Routes, Route } from 'react-router-dom';
+import { HashRouter, Routes, Route } from 'react-router-dom';
 
 function App() {
   const { t } = useTranslation('home');
@@ -15,7 +15,7 @@ function App() {
   
 
   return (
-    <BrowserRouter basename={import.meta.env.BASE_URL}>
+    <HashRouter>
       
       <div className="bg">
         <div className="pat" aria-hidden="true" />
@@ -37,7 +37,7 @@ function App() {
 
       </div>
       
-  </BrowserRouter>
+  </HashRouter>
   );
 }
 
