@@ -15,7 +15,7 @@ function App() {
   
 
   return (
-    <BrowserRouter>
+    <BrowserRouter basename={import.meta.env.BASE_URL}>
       
       <div className="bg">
         <div className="pat" aria-hidden="true" />
